@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/consultar-classificacoes-tributarias/consultar-classificacoes-tributarias-imposto-seletivo/consultar-classificacoes-tributarias-imposto-seletivo.component.scss"],
+  "sourcesContent": [":host ::ng-deep input::placeholder {\n  color: transparent !important;\n}\n\n:host ::ng-deep .filter-stat {\n  display: none !important;\n}"],
+  "mappings": "AAAA,MAAA,UAAA,KAAA,cACE,MAAA,sBAGF,MAAA,UAAA,CAAA,YACE,QAAA",
+  "names": []
+}

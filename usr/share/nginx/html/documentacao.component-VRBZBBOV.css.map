@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/documentacao/documentacao.component.scss"],
+  "sourcesContent": [".container-principal {\n    background-color: lightgray;\n    padding: 20px;\n}"],
+  "mappings": "AAAA,CAAA,oBACI,iBAAA,QADJ,QAEI",
+  "names": []
+}
